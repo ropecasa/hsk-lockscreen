@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HSK LockScreen</string>
+    <string name="app_subtitle">Offline Mandarin vocabulary on your lock screen</string>
+
+    <string name="section_levels">HSK Levels</string>
+    <string name="hsk_1">HSK 1 (150 words)</string>
+    <string name="hsk_2">HSK 2 (+154 words)</string>
+    <string name="hsk_3">HSK 3 (+301 words)</string>
+    <string name="hsk_4">HSK 4 (+596 words)</string>
+    <string name="hsk_5">HSK 5 (+1,300 words)</string>
+
+    <string name="section_interval">Rotation Interval (minutes)</string>
+    <string name="interval_hint">30</string>
+    <string name="interval_helper">Minimum 15 minutes (Android WorkManager limit)</string>
+
+    <string name="btn_start_update">Start / Update</string>
+    <string name="btn_stop">Stop</string>
+
+    <string name="status_idle">Status: Stopped</string>
+    <string name="status_active">Status: Active (scheduled rotation)</string>
+
+    <string name="toast_select_level">Select at least one HSK level</string>
+    <string name="toast_started">Lock screen rotation scheduled (%d min)</string>
+    <string name="toast_stopped">Lock screen rotation stopped</string>
+
+    <string name="oem_note">Tip: For reliable background updates on MIUI/HyperOS or OneUI, set battery optimization to Unrestricted and disable system Wallpaper Carousel.</string>
+</resources>
